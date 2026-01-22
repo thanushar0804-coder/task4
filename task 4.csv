@@ -1,0 +1,9 @@
+age,workclass,education,education_num,marital_status,occupation,gender,hours_per_week,income
+39,State-gov,Bachelors,13,Never-married,Adm-clerical,Male,40,<=50K
+50,Self-emp,Bachelors,13,Married,Exec-managerial,Male,13,<=50K
+38,Private,HS-grad,9,Divorced,Handlers-cleaners,Male,40,<=50K
+53,Private,11th,7,Married,Handlers-cleaners,Male,40,<=50K
+28,Private,Bachelors,13,Never-married,Prof-specialty,Female,40,<=50K
+37,Private,Masters,14,Married,Exec-managerial,Female,40,>50K
+49,Private,9th,5,Married,Other-service,Female,16,<=50K
+52,Self-emp,HS-grad,9,Married,Exec-managerial,Male,45,>50K
